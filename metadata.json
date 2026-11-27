@@ -1,0 +1,6 @@
+{
+  "name": "StudyHub – Learn. Grow. Succeed!",
+  "description": "An online learning platform for students and learners across Pakistan to explore courses, watch video lectures, access study materials, practice quizzes, and manage learning goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
